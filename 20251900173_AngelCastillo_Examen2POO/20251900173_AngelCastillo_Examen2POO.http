@@ -1,0 +1,6 @@
+@_20251900173_AngelCastillo_Examen2POO_HostAddress = http://localhost:5177
+
+GET {{_20251900173_AngelCastillo_Examen2POO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
